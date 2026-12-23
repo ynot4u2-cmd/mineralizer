@@ -1,5 +1,6 @@
 (() => {
   const en = {
+    hmShort:"The heatmap uses color to highlight image areas relevant to identification suggestions. The colors shown are from an actual app test using an AI-generated image. Additional colors correspond to other suggestions; intensity does not indicate identification confidence.",
     navHeatmap:"Heatmap",hmEyebrow:"AI MADE VISIBLE",hmTitle:"See what the AI sees.",
     hmIntro:"Which parts of an image are particularly relevant to identification? The heatmap reveals which areas Mineralizer uses to support its suggestions.",
     hmTiger:"Tiger's eye",hmMoon:"Moonstone",
@@ -17,7 +18,7 @@
     f1title:"Identify. Even offline.",f1copy:"AI analyses your photo directly on your smartphone. Recognition works even where no mobile signal is available.",
     f2title:"Add what you know.",f2copy:"Narrow the possibilities using additional mineralogical properties such as hardness and density.",
     f3title:"Every find has a story.",f3copy:"Save your discoveries with photos and find information. Revisit your personal collection whenever you like.",
-    galleryEyebrow:"MINERALIZER IN ACTION",galleryTitle:"More than image recognition.",galleryIntro:"Explore the mineral directory, image quiz and your personal find collection.",
+    galleryEyebrow:"MINERALIZER IN ACTION",galleryTitle:"More than image recognition.",galleryIntro:"See the AI heatmap in action, explore the mineral directory, image quiz and your personal find collection.",
     g1:"Offline AI",g2:"AI identification & filters",g3:"Heatmap",g4:"Mineral directory",g5:"Picture quiz",g6:"Find collection",
     closingTitle:"Your next find awaits.",closingCopy:"Found an interesting rock? Take a photo first. Explore the diversity of minerals and rocks with Mineralizer.",
     terms:"Terms of Service",legal:"Legal notice"

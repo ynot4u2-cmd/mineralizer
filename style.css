@@ -10,26 +10,12 @@ dialog{max-width:min(92vw,650px);max-height:92vh;padding:0;border:1px solid #688
 @media(max-width:640px){.wrap,.topbar-inner{width:calc(100% - 34px)}.topbar-inner{height:61px;gap:10px}.brand{font-size:20px;gap:7px}.brand img{width:31px;height:31px}.topbar nav{display:none}.languages button{padding:7px 9px}.hero-bg{background-image:linear-gradient(180deg,#0b171bf5 0%,#0b171bba 35%,#0b171b10 65%,#10191d 100%),url("assets/hero.jpg");background-position:center,65% bottom;background-size:cover}.hero-inner{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:52px 0 25px;gap:15px}.hero-copy{max-width:none}.hero h1{font-size:clamp(49px,12vw,65px);margin:0 0 20px}.hero h1,.hero h1 em{letter-spacing:-2.8px}.intro{font-size:17px;margin-bottom:24px}.eyebrow{font-size:10px;margin-bottom:15px;letter-spacing:2px}.hero-actions{gap:9px}.btn{min-height:48px;padding:10px 15px;font-size:14px}.hero-device{min-height:0;padding:18px 0 10px}.phone{width:205px;border-radius:29px;padding:4px;transform:rotate(7deg)}.phone-screen{border-radius:24px;border-width:4px}.phone::before{top:76px;height:40px;box-shadow:0 47px #5a6062}.device-shadow{bottom:1px;width:240px;height:35px}.hero-foot{flex-wrap:wrap;gap:8px 13px;font-size:11px;padding:14px 0}.features{padding-block:57px 61px}.section-title h2,.closing h2{letter-spacing:-1.3px}.section-title>p:last-child{font-size:16px}.feature-grid{grid-template-columns:1fr;gap:12px;margin-top:24px}.feature-card{padding:24px}.feature-symbol{width:48px;height:48px;margin-bottom:17px}.feature-symbol svg{width:27px;height:27px}.feature-card h3{font-size:21px}.showcase{padding:50px 0 57px}.showcase-title{display:block;margin-bottom:25px}.showcase-title h2{margin-bottom:14px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.gallery-caption{font-size:12px;padding:9px 10px;gap:3px}.zoom{font-size:14px}.gallery-card{border-radius:10px}.closing{padding:49px 0}.closing-card{display:block;padding:27px 22px}.closing p{font-size:16px;margin-bottom:25px}.footer-inner{grid-template-columns:1fr 1fr;gap:25px 12px}.footer-inner .legal{grid-column:1/-1}.footer{padding:29px 0 36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
-/* Original app output: exact image viewport, no changes to heatmap colors. */
-.heatmap-section{padding:80px 0 94px;background:radial-gradient(ellipse at 82% 45%,#31514c38,transparent 58%),#0e191d;border-top:1px solid #2e4245}
-.heatmap-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,76px);align-items:center}
-.heatmap-copy h2{font-size:clamp(36px,4.4vw,60px);font-weight:770;line-height:1.04;letter-spacing:-2px;margin:0 0 22px}
-.hm-intro{font-size:18px;color:#c5d5d4;line-height:1.65;margin:0 0 26px}
-.hm-legend{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0 0 16px}
-.hm-legend div{display:flex;align-items:center;gap:9px;font-weight:650;font-size:16px}
-.hm-dot{width:12px;height:12px;border-radius:4px;box-shadow:0 0 14px currentColor;display:inline-block}
-.hm-coral{background:#ff6b63;color:#ff6b6366}.hm-cyan{background:#42ddf5;color:#42ddf566}
-.hm-explanation{color:#c1cece;font-size:16px;margin:0 0 22px}
-.hm-note{color:#9eafb2;font-size:13px;line-height:1.6;border-top:1px solid #395052;padding-top:15px;margin:0}
-.hm-visual{background:linear-gradient(145deg,#243338,#141f23);padding:clamp(14px,2.1vw,26px);border:1px solid #435b5b;border-radius:22px;box-shadow:0 25px 65px #0005}
-.hm-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,19px)}
-.hm-panel{margin:0;min-width:0}
-.hm-panel figcaption{font-size:13px;font-weight:700;color:#e5efee;margin:0 0 11px;display:flex;align-items:center;gap:8px}
-.hm-color-mark{display:inline-block;width:20px;height:7px;border-radius:5px;background:linear-gradient(90deg,#ff6b63 0 45%,#42ddf5 55% 100%)}
-.hm-crop{position:relative;overflow:hidden;aspect-ratio:1;border:1px solid #687c7e66;border-radius:13px;background:#111719}
-.hm-crop img{position:absolute;width:208.897%;max-width:none;height:auto;left:-54.352%;top:-83.559%;object-fit:contain}
-.hm-footer{margin:16px 0 0;display:flex;align-items:center;gap:8px;color:#a8c0bb;font-weight:650;font-size:12px;line-height:1.4}
-.hm-live-dot{height:7px;width:7px;flex-shrink:0;background:#91e0cc;border-radius:50%;box-shadow:0 0 11px #91e0cc99}
-@media(max-width:900px){.heatmap-layout{gap:26px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.hm-intro{font-size:16px}.heatmap-section{padding-block:65px}}
-@media(max-width:700px){.heatmap-layout{grid-template-columns:1fr;gap:25px}.heatmap-section{padding-block:54px}.heatmap-copy h2{letter-spacing:-1.3px}.hm-note{font-size:12px}.hm-visual{border-radius:16px}.hm-crop{border-radius:9px}}
-@media(max-width:640px){.showcase .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.showcase .gallery-caption{font-size:10px;padding:8px 6px}.showcase .zoom{display:none}}
+
+/* Four matching photographic phone mockups. */
+.showcase .gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.heatmap-info{display:flex;align-items:flex-start;gap:22px;padding:24px 0 0;color:var(--muted);font-size:13px}
+.heatmap-info>div{display:flex;align-items:center;gap:8px;white-space:nowrap;font-weight:650;color:var(--ink);padding-top:2px}
+.heatmap-info p{margin:0;line-height:1.55}
+.hm-dot{display:inline-block;width:10px;height:10px;border-radius:3px;flex-shrink:0}.hm-coral{background:#ff6b63}.hm-cyan{background:#42ddf5;margin-left:9px}
+@media(max-width:900px){.showcase .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.heatmap-info{display:block}.heatmap-info>div{margin-bottom:10px}}
+@media(max-width:640px){.showcase .gallery-grid{gap:10px}.heatmap-info{padding-top:20px;font-size:12px}}
