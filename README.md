@@ -18,3 +18,7 @@ Die Website enthält Links zur vorhandenen Datenschutzerklärung und zur vorgese
 ## später erweitern
 
 Ein echtes Mineralienlexikon kann später als separater Unterbereich ergänzt werden. Es ist bewusst kein Platzhalter oder unfertiger Lexikoneintrag öffentlich verlinkt.
+
+
+## Heatmap-Update
+Ein tatsächlicher App-Test (Tigerauge und Mondstein) wird mit Original und unveränderter Heatmap in einem eigenen Abschnitt gezeigt. Die Beschriftung ist deutsch und englisch; drei unterschiedliche Werbemotive bleiben in der Galerie. Beim Update die Dateien im bestehenden mineralizer-Repository ersetzen und die beiden neuen JPGs in assets hinzufügen.

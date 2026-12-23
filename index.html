@@ -18,7 +18,7 @@
     <a class="brand" href="#start" aria-label="Mineralizer"><img src="assets/icon.png" width="38" height="38" alt=""><span>Mineralizer</span></a>
     <nav aria-label="Navigation">
       <a href="#features" data-i18n="navFeatures">Funktionen</a>
-      <a href="#gallery" data-i18n="navGallery">Einblicke</a>
+      <a href="#heatmap" data-i18n="navHeatmap">Heatmap</a><a href="#gallery" data-i18n="navGallery">Einblicke</a>
       <a href="https://ynot4u2-cmd.github.io/mineralizer-privacy/" data-i18n="navPrivacy">Datenschutz</a>
     </nav>
     <div class="languages" aria-label="Sprache / Language"><button type="button" id="de" aria-pressed="true">DE</button><button type="button" id="en" aria-pressed="false">EN</button></div>
@@ -71,16 +71,41 @@
     </div>
   </section>
 
+  <section class="heatmap-section" id="heatmap">
+    <div class="wrap heatmap-layout">
+      <div class="heatmap-copy">
+        <p class="eyebrow" data-i18n="hmEyebrow">KI SICHTBAR GEMACHT</p>
+        <h2 data-i18n="hmTitle">Sieh, was die KI erkennt.</h2>
+        <p class="hm-intro" data-i18n="hmIntro">Welche Bildbereiche sind für die Bestimmung besonders relevant? Die Heatmap macht sichtbar, worauf Mineralizer seine Vorschläge stützt.</p>
+        <div class="hm-legend">
+          <div><span class="hm-dot hm-coral"></span><span data-i18n="hmTiger">Tigerauge</span></div>
+          <div><span class="hm-dot hm-cyan"></span><span data-i18n="hmMoon">Mondstein</span></div>
+        </div>
+        <p class="hm-explanation" data-i18n="hmExplanation">In diesem Testbild sind zwei verschiedene Steine untereinander angeordnet. Die rote und türkise Markierung heben jeweils unterschiedliche Bildbereiche hervor.</p>
+        <p class="hm-note" data-i18n="hmNote">Echter App-Test mit KI-generiertem Bildmotiv. Weitere Farben entsprechen anderen Vorschlägen. Die Farbintensität zeigt relative Aktivierungen, keine Bestimmungssicherheit.</p>
+      </div>
+      <div class="hm-visual">
+        <div class="hm-comparison">
+          <figure class="hm-panel">
+            <figcaption data-i18n="hmOriginal">Original</figcaption>
+            <div class="hm-crop"><img src="assets/heatmap-example-original.jpg" width="1080" height="2280" alt="Tigerauge über Mondstein, Original in Mineralizer" data-alt-key="hmOriginalAlt" loading="lazy"></div>
+          </figure>
+          <figure class="hm-panel">
+            <figcaption><span class="hm-color-mark" aria-hidden="true"></span><span data-i18n="hmOverlay">Heatmap</span></figcaption>
+            <div class="hm-crop"><img src="assets/heatmap-example-overlay.jpg" width="1080" height="2280" alt="Originale Heatmap aus Mineralizer: Tigerauge rot, Mondstein türkis" data-alt-key="hmOverlayAlt" loading="lazy"></div>
+          </figure>
+        </div>
+        <div class="hm-footer"><span class="hm-live-dot"></span><span data-i18n="hmFooter">Direkt in der App berechnet · auf dem Smartphone</span></div>
+      </div>
+    </div>
+  </section>
   <section class="showcase" id="gallery">
     <div class="wrap">
       <div class="section-title showcase-title">
         <div><p class="eyebrow" data-i18n="galleryEyebrow">MINERALIZER IN AKTION</p><h2 data-i18n="galleryTitle">Mehr als eine Bilderkennung.</h2></div>
-        <p data-i18n="galleryIntro">Sechs Einblicke in die App – vom ersten Foto bis zu deiner Sammlung.</p>
+        <p data-i18n="galleryIntro">Entdecke das Mineralienverzeichnis, das Bilderquiz und deine persönliche Fundsammlung.</p>
       </div>
       <div class="gallery-grid">
-        <button class="gallery-card" type="button" data-shot="scan" aria-label="Offline-KI"><img src="assets/de-scan.jpg" alt="Mineralizer Offline-Scan" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g1">Offline-KI</span><span class="zoom" aria-hidden="true">↗</span></span></button>
-        <button class="gallery-card" type="button" data-shot="result" aria-label="KI-Bestimmung"><img src="assets/de-result.jpg" alt="KI-Bestimmung per Foto" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g2">KI-Bestimmung &amp; Filter</span><span class="zoom" aria-hidden="true">↗</span></span></button>
-        <button class="gallery-card" type="button" data-shot="heatmap" aria-label="Heatmap"><img src="assets/de-heatmap.jpg" alt="Heatmap der KI-Erkennung" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g3">Heatmap</span><span class="zoom" aria-hidden="true">↗</span></span></button>
         <button class="gallery-card" type="button" data-shot="directory" aria-label="Verzeichnis"><img src="assets/de-directory.jpg" alt="Mineralien- und Gesteinsverzeichnis" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g4">Mineralienverzeichnis</span><span class="zoom" aria-hidden="true">↗</span></span></button>
         <button class="gallery-card" type="button" data-shot="quiz" aria-label="Bilderquiz"><img src="assets/de-quiz.jpg" alt="Mineralienbilderquiz" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g5">Bilderquiz</span><span class="zoom" aria-hidden="true">↗</span></span></button>
         <button class="gallery-card" type="button" data-shot="journal" aria-label="Fundsammlung"><img src="assets/de-journal.jpg" alt="Persönliche Fundsammlung" width="600" height="1067" loading="lazy"><span class="gallery-caption"><span data-i18n="g6">Fundsammlung</span><span class="zoom" aria-hidden="true">↗</span></span></button>
